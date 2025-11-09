@@ -1,0 +1,5 @@
+Java is a powerful programming language.
+Java is widely used in enterprise applications.
+The strength of Java lies in its portability, security, and scalability.
+Many developers love Java because Java makes backend development easier.
+Spring Boot and Java together form a strong foundation for building microservices.
